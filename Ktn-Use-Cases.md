@@ -5,6 +5,8 @@
     * The operator has the option of adding more transfer zone locations, if the pallet is too large and it cannot fit on only one location.
     * The operator finishes the flow by creating a picking task for the pallet.
 
+![stock_to_transfer_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/setup_docker_as_startup/stock_to_transfer_1.png) 
+
 * Select Pallet Destination
     * Operator scans pallet, scans storage line and enters the location number of the line where it is placed in the transfer zone
     * Operator gets shown a possible destination and confirms it (this is just an indication)
