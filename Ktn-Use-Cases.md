@@ -41,28 +41,40 @@
 
 # Use Case 3 -> From Stock To Destination
 
-* Pick Pallet
-    * Operator scans pallet and selects group and type of the destination line
-
-* Drop Pallet
-    * Operator scans pallet and destination and confirms the drop to this destination
+* Stock to Destination
+    * Operator scans pallet, scans the location line and enters location number of the destination
+    * Operator drops pallet to destination
 
 ![stock_to_destination_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/stock_to_destination_1.png) 
 
 # Use Case 4 -> Shifting Pallet
+* Shift pallet
+    * Operator chooses whether he wants to pick up a pallet or drop off a pallet
+
+![shift_pallet_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/shift_pallet_1.png) 
 
 * Pick Pallet
     * Operator scans pallet, scans the location line and enters the location number where the pallet currently is
 
+![shift_pallet_2](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/shift_pallet_2.png) 
+
 * Drop Pallet
     * Operator scans pallet, scans the location line and enters the location number where the pallet is placed
-
-![shifting_pallets_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/shifting_pallets_1.png) 
 
 # Use Case 5 -> Clean Lines And Locations
 
 * Operator has the option to free an entire storage line or a location
 
-![clean_lines_locations_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/clean_lines_locations_1.png) 
+![clean_lines_locations_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/clean_lines_locations_1.png)
+
+# Use Case 6 -> Stock to Truck
+
+* Stock to truck
+    * Operator scans pallet which will be taken from stock to exit
+    * Operator completes move
+
+![stock_to_exit_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/stock_to_exit_1.png) 
+
+![stock_to_exit_2](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/stock_to_exit_2.png) 
 
  
