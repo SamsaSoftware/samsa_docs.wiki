@@ -24,8 +24,6 @@
 
 ![transfer_zone_to_destination_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/transfer_zone_to_destination_1.png) 
 
-![transfer_zone_to_destination_2](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/transfer_zone_to_destination_2.png) 
-
 # Use Case 2 -> AGV Transfer To Destination
 
 * AGV Transfer To Destination
