@@ -13,6 +13,7 @@
     * Operator scans pallet, scans storage line and enters the location number of the line where it is placed in the transfer zone
     * Operator gets shown a possible destination and confirms it (this is just an indication)
     * Operator can choose to take the pallet directly to exit
+![select_final_dest_1](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/select_final_dest_1.png) 
 
 
 * Manual Transfer Zone To Destination
