@@ -1,4 +1,6 @@
 # Use Case 1 -> Manual Transfer Zone To Destination
+![stock_to_transfer_UC](https://github.com/SamsaSoftware/samsa_docs/blob/main/images_for_wikis/Client_server/Ktn_use_cases/stock_to_transfer_UC.png) 
+
 * Stock To Manual Transfer Zone:
     * Operator scans pallet, scans storage line (has to be a "manual" line) and enters the location number of the line
     * If the location is available (not occupied by another pallet, not booked by an AGV) the operator needs to select the destination group and type of the line where the pallet will be placed.
