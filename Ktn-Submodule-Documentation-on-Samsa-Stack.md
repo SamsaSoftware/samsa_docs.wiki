@@ -37,3 +37,5 @@ Then we just use the following commands in the samsa-stack folder:
 
 `git submodule update --init`
 
+Location database : docker/mongodb/data/backup/
+
