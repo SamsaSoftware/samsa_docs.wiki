@@ -11,7 +11,7 @@ Login: support-AGV-PRD
 Password:   (2)
  
 VM:
-De VM is de S-BE-KI-AGVTEST (10.222.176.231).
+De VM is de S-BE-KI-AGVTEST (10.222.176.231).  Windows Server TEST
 User om in te loggen op de VM via RDP:
 Support-AGVTest@itglo.net
 Password:  (3)
@@ -28,4 +28,4 @@ Password:  (5)
 Docker registry (run on the server)	
 command	docker login registry.geodotnet.nl -u <user> password <password>
 
-ssh support-agvtest@itglo.net@10.222.176.229
+ssh support-agvtest@itglo.net@10.222.176.229 - LINUX SERVER
