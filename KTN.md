@@ -1,6 +1,6 @@
 Description of KTN
 
-Connection to the servers: 
+Connection to the servers: https://github.com/SamsaSoftware/samsa_docs/wiki/Connection-to-the-KTN-Servers
 
 Deployment : https://github.com/SamsaSoftware/samsa_docs/wiki/Deployment
 
