@@ -59,7 +59,7 @@ to uppdate on linux just make update of samsa-stack on git , then enter on serve
 ssh support-agvtest@itglo.net@10.222.176.229 and in folder samsa-stack write thsi command:		sudo make build
 
 
-How to add new corn:
+How to add new cron:
 	create file : backup.sh with :
 					 cd /home/support-agvtest@itglo.net/samsa-stack
 					make backup
