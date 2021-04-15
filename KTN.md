@@ -9,3 +9,5 @@ Instalation: https://github.com/SamsaSoftware/samsa_docs/wiki/Instalation
 Configuration: https://github.com/SamsaSoftware/samsa_docs/wiki/Configuration-KTN
 
 Database: https://github.com/SamsaSoftware/samsa_docs/wiki/Database-KTN
+
+Troubleshooting: https://github.com/SamsaSoftware/samsa_docs/wiki/Troubleshooting-KTN
