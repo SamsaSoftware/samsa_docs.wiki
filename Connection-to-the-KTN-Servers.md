@@ -50,3 +50,4 @@ Docker registry (run on the server)
 command	docker login registry.geodotnet.nl -u <user> password <password>
 
 ssh Support-AGVUAT@itglo.net@10.222.176.229 - LINUX SERVER
+password: L1KVjqOslLYKjq8Lurf6
