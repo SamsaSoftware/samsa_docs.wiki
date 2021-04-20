@@ -5,33 +5,38 @@ Instalation of KTN
 
 
 Get Docker and docker-compose:
-	$ sudo apt-get install docker
-	$ sudo apt-get install docker-compose
-To check if its installed:
-	$ sudo docker --version 
-	$ sudo docker-compose --version 
-Run to check if docker is working:
+* sudo apt-get install docker
+* sudo apt-get install docker-compose
 
-	$ sudo docker run hello-world
+To check if its installed:
+*  sudo docker --version 
+*  sudo docker-compose --version 
+
+Run to check if docker is working:
+*  sudo docker run hello-world
 
 
 Get git:
-	$ sudo apt-get install git-all
+* sudo apt-get install git-all
+
 Clone samsa-stack(ktn-test branch):
-	$ git clone https://github.com/SamsaSoftware/samsa-stack.git
+* git clone https://github.com/SamsaSoftware/samsa-stack.git
+
 Enter in samsa-stack:
-	$ cd samsa-stack
+*  cd samsa-stack
+
 Start docker :
-	$ docker-compose up -d –build
-	$ docker ps
+* docker-compose up -d –build
+* docker ps
 
 Errors: -Port error: its allready used
-		How to fix: Change port or stop app on that port.
-	-Unsupported config option for services.volumes: 'mongodbdata' 
-		How to fix : Be sure that you are in the right branch
-	-Some login problem
-		How to fix:  $docker login registry.geodotnet.nl    	
-			    ge0d0tnet
+* How to fix: Change port or stop app on that port.
+
+* Unsupported config option for services.volumes: 'mongodbdata' 
+	* How to fix : Be sure that you are in the right branch
+* Some login problem
+	* How to fix:  $docker login registry.geodotnet.nl    	
+			   
 	
 Remember: whan you change something you have to go samsa-stack then to ktn-test branch
 and open version file to change version.Then go to actions (BE SURE YOU ARE IN RIGHT BRANCH) and wait for workflow to be finished or use re-run jobs.
@@ -45,18 +50,22 @@ To check: got to remote desktop , connect and then  in browser search:
 		https://S-BE-KI-AGVTST1.itglo.net
 
 When uppdates: 
+
 On windows : you have commands in makefile
+
 on linux : run makefile
-	commans:
-		-to open makefile and edit it 
-			sudo vi makefile 
-				- press I to edit  then esc  and write :wq to save and close
-		-sudo make clean
+* commans:
+   * to open makefile and edit it 
+		* sudo vi makefile 
+		*  press I to edit  then esc  and write :wq to save and close
+   * sudo make clean
+
 to run makefile:
-		-sudo make build 
+	* sudo make build 
 
 to uppdate on linux just make update of samsa-stack on git , then enter on server with 
-ssh support-agvtest@itglo.net@10.222.176.229 and in folder samsa-stack write thsi command:		sudo make build
+ssh support-agvtest@itglo.net@10.222.176.229 and in folder samsa-stack write this command:
+		sudo make build
 
 
 How to add new cron:
