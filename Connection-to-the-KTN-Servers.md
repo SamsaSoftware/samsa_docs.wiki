@@ -55,3 +55,6 @@ password: L1KVjqOslLYKjq8Lurf6
 
 
 docker exec -it samsa-stack bash
+
+
+url production : https://s-be-ki-agvprd1.itglo.net/api/
