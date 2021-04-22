@@ -11,3 +11,5 @@ Configuration: https://github.com/SamsaSoftware/samsa_docs/wiki/Configuration-KT
 Database: https://github.com/SamsaSoftware/samsa_docs/wiki/Database-KTN
 
 Troubleshooting: https://github.com/SamsaSoftware/samsa_docs/wiki/Troubleshooting-KTN
+
+Crons: https://github.com/SamsaSoftware/samsa_docs/wiki/cronJobs
