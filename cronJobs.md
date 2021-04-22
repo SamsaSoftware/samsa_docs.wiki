@@ -4,27 +4,27 @@ Go to browser backend ,in admin-CronJob you need to create 4 cronjobs:
 EXAMPLE:
 
 
-Name: runAGVjobs
+Name: runAGVjobs                                                (Give a name)
 
-ObjectType: workspace
+ObjectType: workspace                                           (from where you take the method)
 
-Primarykey(object): WorkspaceKtn
+Primarykey(object): WorkspaceKtn                                (its the title from admin-workspaces)
 
-Method: planSetForAgv 
+Method: planSetForAgv                                           (name of the method)
 
-Date: 22-04-2021 11:36
+Date: 22-04-2021 11:36                                          (select start date :you can select an old date to start now)
 
-Status: scheduled
+Status: scheduled                                               (to start or to stop)
 
-Data: {[]}
+Data: {[]}                                                      (don't know)
 
-Repeat: checked
+Repeat: checked                                                 (to be repeatable)
 
-Service: unchecked
+Service: unchecked                                              (don't know)
 
-Delay (seconds): 180
+Delay (seconds): 180                                            (repeat every X secons)
 
-Action: run
+Action: run                                                     (run / stop) 
 
 
 2- run mission update
