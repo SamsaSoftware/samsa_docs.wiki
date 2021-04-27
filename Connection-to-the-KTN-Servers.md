@@ -52,7 +52,7 @@ command	docker login registry.geodotnet.nl -u <user> password <password>
 ssh Support-AGVUAT@itglo.net@10.222.176.229 - LINUX SERVER
 password: L1KVjqOslLYKjq8Lurf6
 
-
+* How to connect to bash: 
 
 docker exec -it samsa-stack bash
 
