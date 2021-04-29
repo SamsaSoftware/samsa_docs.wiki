@@ -14,7 +14,7 @@ How to stop apache :
 
 ####  2. Run update Users/Masterdata in Config
 
-####  3. Run Testcases for Locations ... (nu trebuie tot timpul) 
+####  3. Run Testcases for Locations ... (not all the time) 
 
 #### 4. check if users are active (scanner and desktop)
 
