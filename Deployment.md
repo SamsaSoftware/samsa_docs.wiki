@@ -9,3 +9,17 @@ How to stop apache :
 2. sudo apt-get autoremove
 3. sudo rm -rf /etc/apache2
 
+
+####  1. Run Activate in Workspace - update UI
+
+####  2. Run update Users/Masterdata in Config
+
+####  3. Run Testcases for Locations ... (nu trebuie tot timpul) 
+
+#### 4. check if users are active (scanner and desktop)
+
+#### Desktop - only Warehouse Management Menu
+
+#### Scanner - only scanners menus
+
+#### 5. Check if Cron is running - in CronJobs (Admin UI)
