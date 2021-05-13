@@ -1,9 +1,14 @@
 # How to map on server the container:
    
-In samsa-stack (check branch to be correct) , in docker-composer.yml and in /docker/docker-composer.yml  you need to add in volumes: 
+In samsa-stack (check branch to be correct) , in docker-composer.yml and in /docker/docker-composer.yml  
+you need to add in volumes: 
+
                  - ./volume/backend/img:/var/www/html/app/backend/app/public/img:delegated
+
                  - ./volume/backend/prints:/var/www/html/app/backend/app/public/prints:delegated
+
                  - ./volume/backend/uploads:/var/www/html/app/backend/app/public/uploads:delegated
+
 This will get files/folders from /var/www/html/app/backend/app/public/uploads and map them in  /volume/backend/uploads
 
 After that you need to make a pull and then to update the app (sudo make start)
