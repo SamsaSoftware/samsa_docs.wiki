@@ -15,3 +15,5 @@ Troubleshooting: https://github.com/SamsaSoftware/samsa_docs/wiki/Troubleshootin
 Crons: https://github.com/SamsaSoftware/samsa_docs/wiki/cronJobs
 
 Certification : https://github.com/SamsaSoftware/samsa_docs/wiki/PFX-extract-certification
+
+Fire alarm: https://github.com/SamsaSoftware/samsa_docs/wiki/Fire-Alarm
