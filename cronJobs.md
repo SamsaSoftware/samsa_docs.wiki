@@ -169,6 +169,6 @@ Repeat: checked
 
 Service: unchecked
 
-Delay (seconds): 10
+Delay (seconds): 90
 
 Action: run
