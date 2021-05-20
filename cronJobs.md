@@ -18,7 +18,7 @@ After that you need to make a pull and then to update the app (sudo make start)
 # How to make crons in backend:
 Go to browser backend ,in admin-CronJob you need to create 4 cronjobs:
 
-1- run agv job
+# 1- run agv job
 EXAMPLE:
 
 
@@ -45,7 +45,7 @@ Delay (seconds): 180                                            (repeat every X 
 Action: run                                                     (run / stop) 
 
 
-2- run mission update
+# 2- run mission update
 EXAMPLE:
 
 Name: updateMissions
@@ -71,7 +71,7 @@ Delay (seconds): 180
 Action: run
 
 
-3- run integration message
+# 3- run integration message
 EXAMPLE:
 
 Name: integrationmessage
@@ -98,7 +98,7 @@ Action: run
 
 
 
-4- run vehicles 
+# 4- run vehicles 
 EXAMPLE:
 
 Name: importvehicles
@@ -120,5 +120,55 @@ Repeat: checked
 Service: unchecked
 
 Delay (seconds): 900
+
+Action: run
+
+# 5- run export and delete Archive 
+EXAMPLE:
+
+Name: CleanAndExportData
+
+ObjectType: workspace
+
+Primarykey(object): WorkspaceKtn
+
+Method: exportAndCleanArchive 
+
+Date: 22-04-2021 11:36
+
+Status: scheduled
+
+Data: {[]}
+
+Repeat: checked
+
+Service: unchecked
+
+Delay (seconds): 86400
+
+Action: run
+
+# 6- run check events
+EXAMPLE:
+
+Name: CleanAndExportData
+
+ObjectType: workspace
+
+Primarykey(object): WorkspaceKtn
+
+Method: eventChecker 
+
+Date: 22-04-2021 11:36
+
+Status: scheduled
+
+Data: {[]}
+
+Repeat: checked
+
+Service: unchecked
+
+Delay (seconds): 10
 
 Action: run
