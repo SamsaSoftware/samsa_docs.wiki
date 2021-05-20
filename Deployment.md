@@ -23,3 +23,9 @@ How to stop apache :
 #### Scanner - only scanners menus
 
 #### 5. Check if Cron is running - in CronJobs (Admin UI)
+
+# Give permission for this folders : prints  , uploads 
+
+Connect to bash (container) and go to /var/www/html/app/backend/app/public .
+
+use this commands : chmod -R 777 filename 
