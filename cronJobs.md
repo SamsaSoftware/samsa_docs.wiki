@@ -151,7 +151,7 @@ Action: run
 # 6- run check events
 EXAMPLE:
 
-Name: CleanAndExportData
+Name: CheckEvents
 
 ObjectType: workspace
 
