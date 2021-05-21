@@ -35,6 +35,8 @@ clientsocketktn:                            ## start clientsocketKTN
 
          $(dc) exec -T backend bash -c "nohup php app/backend/app/public/index.php run clientsocketktn &"
 
+## You need to wait till the image is created (in git Actions)
+
 ### Connect to the server and update it : https://github.com/SamsaSoftware/samsa_docs/wiki/Deployment
 
 ### Add the new cron on the server : sudo crontab -e and add for prodServer: 
