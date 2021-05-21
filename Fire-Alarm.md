@@ -61,3 +61,5 @@ And you can check on frontend if the error message is  FIRE ALARM ON!!
 Then check in backend if cronjobs are stoped from running (need to be scheduled) and in Integrationsystem if the route have the new updatedatetime and have message deleteRoute
 
 
+## In frontend - configuration you can reset the alarm (Reset Alarms)
+
