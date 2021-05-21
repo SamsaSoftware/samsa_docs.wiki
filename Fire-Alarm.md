@@ -61,5 +61,7 @@ And you can check on frontend if the error message is  FIRE ALARM ON!!
 Then check in backend if cronjobs are stoped from running (need to be scheduled) and in Integrationsystem if the route have the new updatedatetime and have message deleteRoute
 
 
+
 ## In frontend - configuration you can reset the alarm (Reset Alarms)
 
+Agv can't be planned if alarm is red on the fronted screen . Thats why you need to reset the alarm. And in bash you need to rerun the clientsocket (if you dont want to wait 6h) :nohup php app/backend/app/public/index.php run clientsocketktn &
