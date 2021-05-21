@@ -48,4 +48,14 @@ clientsocketktn:                            ## start clientsocketKTN
 ### In backend on windows you need to add in CronJob the new cron : https://github.com/SamsaSoftware/samsa_docs/wiki/cronJobs
 
 
+To make an test , you need to run  in container : nohup php app/backend/app/public/index.php run clientsocketktn &
+
+And then run : nohup php app/backend/app/public/index.php run clientsocketktn
+
+Open nohup.out to check if the fire alarm is set .
+
+And you can check on frontend if the error message is  FIRE ALARM ON!!
+
+Then check in backend if cronjobs are stoped from running (need to be scheduled) and in Integrationsystem if the route have the new updatedatetime and have message deleteRoute
+
 
