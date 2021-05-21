@@ -27,7 +27,7 @@ make -B clientsocketktn
 
 cd /home/support-agvtest@itglo.net/samsa-stack
 
-make -B cron
+make -B clientsocketktn
 
 ### Add in samsa-stack/Makefile  : 
 
