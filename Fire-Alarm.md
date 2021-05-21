@@ -13,7 +13,7 @@ You need to add php7.1-sockets in samsa-stack/docker/dockerfile on line 22 (wher
 
 Add port 8090:8090 in samsa-stack/docker-compose.yml and in samsa-stack/docker/docker-compose.yml   (where is port 80:80 )
 
-Create file like cron.sh  with the name clientsocketktn.sh with this inside for ProdServer:
+### Create file like cron.sh  with the name clientsocketktn.sh with this inside for ProdServer:
 
 #!/usr/bin/env bash
 
@@ -21,7 +21,7 @@ cd /home/support-agv@itglo.net/samsa-stack
 
 make -B clientsocketktn
 
-For TestServer:
+### For TestServer:
 
 #!/usr/bin/env bash
 
