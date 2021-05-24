@@ -1,3 +1,6 @@
+To debug on server: \Application\Controller\Log::getInstance()->AddDebug("TEXT00000");
+
+
 Open container for backend and run this to open the socket:
  
     php public/index.php run socketktn
