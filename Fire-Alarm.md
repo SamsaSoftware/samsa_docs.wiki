@@ -41,11 +41,11 @@ clientsocketktn:                            ## start clientsocketKTN
 
 ### Add the new cron on the server : sudo crontab -e and add for prodServer: 
 
-0 6 * * * /home/support-agv@itglo.net/samsa-stack/clientsocketktn.sh
+0 */6 * * * /home/support-agv@itglo.net/samsa-stack/clientsocketktn.sh
 
 ### for prodTest:
 
-0 6 * * * /home/support-agvtest@itglo.net/samsa-stack/clientsocketktn.sh
+0 */6 * * * /home/support-agvtest@itglo.net/samsa-stack/clientsocketktn.sh
 
 ### In backend on windows you need to add in CronJob the new cron : https://github.com/SamsaSoftware/samsa_docs/wiki/cronJobs
 
