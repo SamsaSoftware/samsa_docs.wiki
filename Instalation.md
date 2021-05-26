@@ -70,22 +70,32 @@ ssh support-agvtest@itglo.net@10.222.176.229 and in folder samsa-stack write thi
 
 How to add new cron:
 	create file : backup.sh with :
-					 cd /home/support-agvtest@itglo.net/samsa-stack
-					make backup
- 	commands inside 
-	use this command to be able to run this file:
-				chmod +x backup.sh
-	create file : cron.sh with :
-					 cd /home/support-agvtest@itglo.net/samsa-stack
-					make cron
+                                         #!/usr/bin/env bash
 
-	use this command to be able to run this file:
-				chmod +x cron.sh
+					 cd /home/support-agvtest@itglo.net/samsa-stack
+					 make -B  backup
+
+	create file : cron.sh with :
+
+					 #!/usr/bin/env bash
+
+                                         cd /home/support-agvtest@itglo.net/samsa-stack
+                                         make -B cron
+
+
  
  crontab -e  to edit cronetab:
+
 0 1 * * *  /home/support-agvtest@itglo.net/samsa-stack/backup.sh
+
 */10 * * * * /home/support-agvtest@itglo.net/samsa-stack/cron.sh
+
 crontab -l to see output
 
 
 https://www.digitalocean.com/community/tutorials/how-to-use-cron-to-automate-tasks-ubuntu-1804
+
+
+## The new cron is cronktnfixture
+
+I just changed from startcron to cronktnfixture from makefile.
