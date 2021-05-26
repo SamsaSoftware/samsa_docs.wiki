@@ -70,6 +70,7 @@ ssh support-agvtest@itglo.net@10.222.176.229 and in folder samsa-stack write thi
 
 How to add new cron:
 	create file : backup.sh with :
+
                                          #!/usr/bin/env bash
 
 					 cd /home/support-agvtest@itglo.net/samsa-stack
