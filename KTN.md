@@ -17,3 +17,5 @@ Crons: https://github.com/SamsaSoftware/samsa_docs/wiki/cronJobs
 Certification : https://github.com/SamsaSoftware/samsa_docs/wiki/PFX-extract-certification
 
 Fire alarm: https://github.com/SamsaSoftware/samsa_docs/wiki/Fire-Alarm
+
+Agumos connection: https://github.com/SamsaSoftware/samsa_docs/wiki/AGUMOS-connection
