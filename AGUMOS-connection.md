@@ -1,8 +1,8 @@
 # Test-server:
 
-Name-Agumos
+Name: Agumos
 
-Type-REST
+Type: REST
 
 Update time: dd-mm-yyyy|hh24:mi
 
