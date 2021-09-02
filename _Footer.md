@@ -1,1 +1,0 @@
-Fire alarm : https://github.com/SamsaSoftware/samsa_docs/wiki/Fire-Alarm
