@@ -53,7 +53,7 @@ clientsocketktn:                            ## start clientsocketKTN
 ### In backend on windows you need to add in CronJob the new cron : https://github.com/SamsaSoftware/samsa_docs/wiki/cronJobs
 
 
-To make an test , you need to run  in container : nohup php app/backend/app/public/index.php run socketktn &
+To make an test first you need to change the ip to 0.0.0.0 on ClientSocketKtnController.php from DataFixture then you need to run  in container : nohup php app/backend/app/public/index.php run socketktn &
 
 And then run : nohup php app/backend/app/public/index.php run clientsocketktn
 
