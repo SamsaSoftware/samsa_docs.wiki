@@ -1,4 +1,7 @@
 ### How to import data from CSV file
+            
+In this example we import / update the materials
+
 1. The function for import in the object: 
 
     `public function importMaterialData($data, $mappings = [])`
@@ -57,11 +60,9 @@
             `$mObj->createAndAdd($typeComp, (string)$returnComponentMaterialGrid, $typeContextmenu, $data);`
             `$workspaceD->createField($viewId, "importDialogMaterial", \Application\Document\Field::TYPE_FILE, "", "fileName", "Fisier CSV/EXCEL", true, "", "");`
             `$workspaceD->createField($viewId, "importDialogMaterial", \Application\Document\Field::TYPE_BUTTON, "", "save", "Importă/actualizează materiale", true, "method", "", "importMaterialData(@fileName@);", "", "showMessage(\"@name@\");");`
-            
-            
-
 
 4. Observations!
 * The CSV file must contain columns from "mappings" and vice versa, and as a delimiter we use ";".
 * On the server the import time lasts, we have to wait until all the data is imported.
 * Locally only part of the CSV file is imported.
+
