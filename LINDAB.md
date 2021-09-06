@@ -1,1 +1,2 @@
 ### 1. How to import data from CSV file:  https://github.com/SamsaSoftware/samsa_docs/wiki/Lindab---How-to-import-data-from-CSV-file
+### 2. How to create field: https://github.com/SamsaSoftware/samsa_docs/wiki/Create-field
