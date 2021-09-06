@@ -1,1 +1,1 @@
-### Page 1
+### 1. How to import data from CSV file:  https://github.com/SamsaSoftware/samsa_docs/wiki/Lindab---How-to-import-data-from-CSV-file
