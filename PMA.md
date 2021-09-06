@@ -1,2 +1,2 @@
-### Page 1:How to import data from CSV file: https://github.com/SamsaSoftware/samsa_docs/wiki/How-to-import-data-from-CSV-file
-### Page 2:
+### Page 1 -How to import data from CSV file: https://github.com/SamsaSoftware/samsa_docs/wiki/How-to-import-data-from-CSV-file
+### Page 2 -Create field : https://github.com/SamsaSoftware/samsa_docs/wiki/How-to-create-fields
