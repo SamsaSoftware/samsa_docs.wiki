@@ -1,7 +1,7 @@
 ### How to import data from CSV file
 1. The function for import in the object: 
 
-     `public function importMaterialData($data, $mappings = [])`
+    `public function importMaterialData($data, $mappings = [])`
     `{`
     `\Application\Controller\Log::getInstance()->AddRow('mappings importCsv');`
     `// import into parent with mapped parent via external relations`
@@ -18,7 +18,7 @@
 
 2. The function for import in Workspace:
 
-`public function importMaterialData($data){`
+    `public function importMaterialData($data){`
     `$log = \Application\Controller\Log::getInstance();`
     `$log->AddRow('ImportMaterials >-on parent --> ' . json_encode($data));`
     `$dataNew = json_decode($data, true);`
