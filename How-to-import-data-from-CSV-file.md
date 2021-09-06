@@ -1,5 +1,6 @@
 ### How to import data from CSV file
 1. The function for import in the object: 
+
 `public function importData($data, $mappings = [])`
 `{`
 `\Application\Controller\Log::getInstance()->AddRow('mappings importCsv');`
