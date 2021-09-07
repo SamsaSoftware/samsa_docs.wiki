@@ -11,5 +11,3 @@
 * Select “WorspacePma”
 * Press right-click and select “importUI”, attach files by dragging and then press “ImportUI”.
 
-### How to activate “Worskpace”:
-*  Select the desired Workspace, press double click and then press “Activate”.
