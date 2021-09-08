@@ -1,6 +1,16 @@
 ### How to import data from CSV file
+## Observations!
+* The CSV file must contain columns from "mappings" and vice versa, and as a delimiter we use ";".
+* On the server the import time lasts, we have to wait until all the data is imported.
+* Locally only part of the CSV file is imported.
+
+Files for import in Lindab are:
+* For products -> https://drive.google.com/drive/folders/16MRUATC4SOKhLvY8aCOgNIGgtzNlfUg_
+* For productsgroup -> https://drive.google.com/drive/folders/16MRUATC4SOKhLvY8aCOgNIGgtzNlfUg_
+* For planners -> https://drive.google.com/drive/folders/16MRUATC4SOKhLvY8aCOgNIGgtzNlfUg_
+* For partnercompanies -> https://drive.google.com/drive/folders/16MRUATC4SOKhLvY8aCOgNIGgtzNlfUg_
             
-In this example we import / update the materials
+In this example we import / update the product groups
 
 1. The function for import in the object: 
 
@@ -52,8 +62,5 @@ In this example we import / update the materials
     `$workspaceD->createField($viewId, "importDialogProductgroup", \Application\Document\Field::TYPE_BUTTON, "", "save", "Importă/actualizează productgroup", true, "method", "", "importProductGroupData(@fileName@);", "", "showMessage(\"@name@\");");`
    
 
-4. Observations!
-* The CSV file must contain columns from "mappings" and vice versa, and as a delimiter we use ";".
-* On the server the import time lasts, we have to wait until all the data is imported.
-* Locally only part of the CSV file is imported.
+
 
