@@ -1,1 +1,1 @@
-Connection with NAVISION on servers :  
+Connection with NAVISION on servers :  https://github.com/SamsaSoftware/samsa_docs/wiki/dumocom-connection-with-navi
