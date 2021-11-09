@@ -1,13 +1,13 @@
-pull the image on a machine with internet access.
+pull the image local:
 
-           $ docker pull hello-world
+           $ docker pull registry.geodotnet.nl/samsa-stack:<BRANCH_NAME>
 
 save that image to a .tar file.
 
-           $ docker save --output hello-world.tar {your image name or ID}
+           $ docker save --output name_of_the_file.tar {your image name or ID  find it with docker iamges}
 
 copy that file to any machine.
 
 load the .tar file to docker.
 
-           $docker load --input hello-world.tar
+           $docker load --input name_of_the_file.tar
