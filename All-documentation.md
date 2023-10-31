@@ -2,7 +2,7 @@
 
 [API overview.docx](https://github.com/SamsaSoftware/samsa_docs/files/13213668/API.overview.docx)
 
-[Grafana documentation.odt](https://github.com/SamsaSoftware/samsa_docs/files/13213669/Grafana.document
+[Grafana documentation.odt](https://github.com/SamsaSoftware/samsa_docs/files/13213740/Grafana.documentation.odt)
 
 
 [Documentation connecting to dumocom server.odt_0.odt](https://github.com/SamsaSoftware/samsa_docs/files/13213735/Documentation.connecting.to.dumocom.server.odt_0.odt)
