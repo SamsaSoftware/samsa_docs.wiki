@@ -1,4 +1,7 @@
 Server full, no space
+
+connect samsa staging server 
+
 -go to /opt/registry/volume/registry/registry/docker/registry/v2/repostitories/...
 
 -remove all files :sudo rm -R *
