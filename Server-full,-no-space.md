@@ -6,6 +6,10 @@ connect samsa staging server
 
 -remove all files :sudo rm -R *
 
--restart docker daemon : sudo systemctl start docker
+-go to /opt/registry/volume/registry/registry/docker/registry/v2/blobs/...
+ 
+-remove all files :sudo rm -R *
+
+-restart docker daemon : sudo systemctl restart docker
 
 -rebuild all the workflows in git (ktn-test , ktn-prod , develop , master)
