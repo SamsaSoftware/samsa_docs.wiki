@@ -11,8 +11,13 @@ We can also try to make transaction longer in db : db.adminCommand( { setParamet
 at the end of each Database::setAutocommit(false);  we need to do   Database::commitTransaction();
 
 and in each try catch (\Exception $e) {
+
             Database::abortTransaction();
+
             $workspace->closeThread($tId);
+
             $log = Log::getInstance();
+
             $log->AddException(" EXCEPTION : " . $e);
+
         }
