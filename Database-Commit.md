@@ -7,8 +7,7 @@ If we set  Database::setAutocommit(true); then it will use the old flow, every t
 (we will use autocommit on true only for big imports or many adds in db)
 
 We can also try to make transaction longer in db : db.adminCommand( { setParameter: 1, transactionLifetimeLimitSeconds: 90 } )  
-
-(we didnt test with this one)
+->(we didnt test with this one)
 
 at the end of each Database::setAutocommit(false);  we need to do   Database::commitTransaction();
 
